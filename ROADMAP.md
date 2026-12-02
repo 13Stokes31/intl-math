@@ -42,9 +42,8 @@
 
 - **0.1.0** — published on Typst Universe on 2026-08-17 (`@preview/intl-math:0.1.0`,
   [typst/packages#5587](https://github.com/typst/packages/pull/5587)).
-- **0.1.1** — fixed and tagged on 2026-10-12, **submitted but not yet merged**. A
-  published version is immutable, so the fixes below only reach users through a
-  new PR to `typst/packages`.
+- **0.1.1** — published on Typst Universe on 2026-10-16
+  (`@preview/intl-math:0.1.1`, [typst/packages#6096](https://github.com/typst/packages/pull/6096)).
   - [x] `extra` on a shipped language replaced its whole table instead of the
     listed keys: `intl(extra: (es: (tan: "tan")))` printed every other Spanish
     word in English, and a partial override of `en` printed bare keys
@@ -56,9 +55,9 @@
   - [x] `just test` no longer installs into the shared `@local` cache: the tests
     import `../lib.typ`. They now assert the fallback cascade, the overrides and
     parity with Typst's 39 native operators, instead of only compiling.
-  - [x] Tag `v0.1.1` and submit the PR: [typst/packages#6096](https://github.com/typst/packages/pull/6096),
-    all three checks green (2026-10-12). Waiting for the merge.
-  - [ ] Bump the import in `examkit` (`lib/notation.typ`) once it is published.
-    Until then CURSOS and Evaluxia keep running 0.1.0, which is fine: they call
-    `intl()` with no `extra`.
+  - [x] Tag `v0.1.1` and submit the Typst Universe PR on 2026-10-12. All three
+    checks passed, and the PR was merged on 2026-10-16.
+  - [x] Update `lib/notation.typ` to `@preview/intl-math:0.1.1` in
+    [Examkit `8f23f02`](https://github.com/13Stokes31/examkit/commit/8f23f020228697dfe941276341e097109bfebc1d).
+    CURSOS loads this version through Examkit.
   - [ ] Manual pass on `TESTING.md` by the author (pending since 0.1.0).
